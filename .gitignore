@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+chroma_db/
+resultats_scenarios.md
+
+# Base de test : régénérée chaque jour (lancer.bat ou au démarrage de l'application)
+data/carthage_air.sqlite
+data/*.tmp.sqlite
+
+# Secrets Streamlit locaux
+.streamlit/secrets.toml
